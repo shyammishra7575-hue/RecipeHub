@@ -1,0 +1,3 @@
+package com.recipehub.recipe;
+
+public enum DietaryTag { VEGETARIAN, VEGAN, GLUTEN_FREE, DAIRY_FREE, NUT_FREE, LOW_CARB, KETO, HIGH_PROTEIN, PESCATARIAN, HALAL }

@@ -1,0 +1,192 @@
+{
+  "users": [
+    {"email": "admin@recipehub.local", "displayName": "RecipeHub Admin", "role": "ADMIN", "bio": "Development-only administrator account."},
+    {"email": "maria@recipehub.local", "displayName": "Maria Rossi", "role": "USER", "bio": "Home cook from Bologna. Pasta is a love language."},
+    {"email": "arjun@recipehub.local", "displayName": "Arjun Mehta", "role": "USER", "bio": "Weeknight curries and big Sunday feasts."},
+    {"email": "aiko@recipehub.local", "displayName": "Aiko Tanaka", "role": "USER", "bio": "Simple Japanese home cooking and bento ideas."},
+    {"email": "sam@recipehub.local", "displayName": "Sam Carter", "role": "USER", "bio": "Baker, brunch enthusiast, salad convert."}
+  ],
+  "recipes": [
+    {
+      "author": "maria@recipehub.local", "title": "Classic Spaghetti Carbonara",
+      "description": "A silky Roman carbonara made the traditional way with eggs, pecorino and crispy guanciale. No cream needed: the sauce comes together off the heat.",
+      "image": "/images/seed/pasta.svg", "cuisine": "ITALIAN", "category": "DINNER", "prep": 10, "cook": 15, "difficulty": "MEDIUM", "servings": 4,
+      "tags": [], "nutrition": {"calories": 620, "proteinG": 27, "carbsG": 72, "fatG": 24},
+      "ingredients": [["spaghetti", 400, "g", null], ["guanciale", 150, "g", "or pancetta, diced"], ["eggs", 3, "", "plus 2 yolks"], ["pecorino romano", 60, "g", "finely grated"], ["black pepper", 2, "tsp", "freshly cracked"], ["salt", null, null, "for the pasta water"]],
+      "steps": ["Bring a large pot of well-salted water to the boil and cook the spaghetti until al dente.", "Meanwhile, fry the guanciale in a dry pan over medium heat until golden and crisp. Turn off the heat.", "Whisk the eggs, yolks, pecorino and plenty of black pepper in a bowl.", "Reserve a cup of pasta water, then drain the pasta and add it to the guanciale pan off the heat.", "Pour in the egg mixture and toss quickly, adding splashes of pasta water until glossy and creamy. Serve immediately with more pecorino."]
+    },
+    {
+      "author": "maria@recipehub.local", "title": "Margherita Pizza at Home",
+      "description": "Crisp, blistered homemade pizza with a simple tomato sauce, fresh mozzarella and basil. The dough rests overnight for the best flavour.",
+      "image": "/images/seed/pizza.svg", "cuisine": "ITALIAN", "category": "DINNER", "prep": 30, "cook": 12, "difficulty": "MEDIUM", "servings": 2,
+      "tags": ["VEGETARIAN"], "nutrition": {"calories": 780, "proteinG": 32, "carbsG": 98, "fatG": 26},
+      "ingredients": [["bread flour", 300, "g", null], ["water", 200, "ml", "lukewarm"], ["instant yeast", 3, "g", null], ["salt", 6, "g", null], ["canned tomatoes", 200, "g", "crushed"], ["fresh mozzarella", 200, "g", "torn"], ["fresh basil", 10, "leaves", null], ["olive oil", 2, "tbsp", null]],
+      "steps": ["Mix flour, water, yeast and salt into a shaggy dough. Knead for 8 minutes until smooth.", "Cover and refrigerate for 12-24 hours, then bring to room temperature for 1 hour.", "Heat the oven to its maximum temperature with a tray or stone inside for 30 minutes.", "Stretch the dough into two thin rounds. Spread with crushed tomatoes seasoned with salt.", "Top with mozzarella and bake 8-12 minutes until blistered. Finish with basil and olive oil."]
+    },
+    {
+      "author": "maria@recipehub.local", "title": "Lemon Ricotta Pancakes",
+      "description": "Fluffy, tender pancakes brightened with lemon zest and creamy ricotta. A weekend brunch favourite that comes together in one bowl.",
+      "image": "/images/seed/pancakes.svg", "cuisine": "AMERICAN", "category": "BREAKFAST", "prep": 10, "cook": 15, "difficulty": "EASY", "servings": 4,
+      "tags": ["VEGETARIAN"], "nutrition": {"calories": 390, "proteinG": 15, "carbsG": 48, "fatG": 15},
+      "ingredients": [["all-purpose flour", 180, "g", null], ["ricotta", 250, "g", null], ["milk", 180, "ml", null], ["eggs", 2, "", null], ["sugar", 2, "tbsp", null], ["baking powder", 2, "tsp", null], ["lemon", 1, "", "zest and juice"], ["butter", 2, "tbsp", "for the pan"]],
+      "steps": ["Whisk flour, sugar, baking powder and a pinch of salt in a large bowl.", "In another bowl whisk ricotta, milk, eggs, lemon zest and 1 tbsp lemon juice.", "Fold the wet mixture into the dry until just combined; a few lumps are fine.", "Cook ladlefuls in a buttered pan over medium heat for 2 minutes per side until golden.", "Serve warm with berries and a drizzle of honey or maple syrup."]
+    },
+    {
+      "author": "arjun@recipehub.local", "title": "Weeknight Chickpea Curry",
+      "description": "A fragrant, creamy chickpea curry with tomatoes, spinach and coconut milk. Ready in 30 minutes and naturally vegan.",
+      "image": "/images/seed/curry.svg", "cuisine": "INDIAN", "category": "DINNER", "prep": 10, "cook": 20, "difficulty": "EASY", "servings": 4,
+      "tags": ["VEGAN", "VEGETARIAN", "GLUTEN_FREE", "DAIRY_FREE"], "nutrition": {"calories": 410, "proteinG": 13, "carbsG": 38, "fatG": 23},
+      "ingredients": [["chickpeas", 800, "g", "canned, drained"], ["coconut milk", 400, "ml", null], ["canned tomatoes", 400, "g", "chopped"], ["onion", 1, "", "finely chopped"], ["garlic", 3, "cloves", "minced"], ["ginger", 1, "tbsp", "grated"], ["garam masala", 2, "tsp", null], ["ground turmeric", 1, "tsp", null], ["spinach", 100, "g", null], ["vegetable oil", 2, "tbsp", null]],
+      "steps": ["Heat the oil in a large pan and soften the onion for 5 minutes.", "Add garlic, ginger, garam masala and turmeric; stir for 1 minute until fragrant.", "Add tomatoes and simmer for 5 minutes until slightly thickened.", "Stir in chickpeas and coconut milk; simmer 10 minutes.", "Wilt in the spinach, season with salt and serve with rice or flatbread."]
+    },
+    {
+      "author": "arjun@recipehub.local", "title": "Butter Chicken",
+      "description": "Tender marinated chicken in a rich, gently spiced tomato and butter sauce. Restaurant flavour, home-kitchen method.",
+      "image": "/images/seed/curry.svg", "cuisine": "INDIAN", "category": "DINNER", "prep": 20, "cook": 35, "difficulty": "MEDIUM", "servings": 4,
+      "tags": ["GLUTEN_FREE", "HIGH_PROTEIN"], "nutrition": {"calories": 560, "proteinG": 38, "carbsG": 14, "fatG": 39},
+      "ingredients": [["chicken thighs", 700, "g", "boneless, cubed"], ["yogurt", 150, "g", "plain"], ["garam masala", 2, "tsp", null], ["butter", 60, "g", null], ["onion", 1, "", "chopped"], ["garlic", 4, "cloves", null], ["ginger", 1, "tbsp", "grated"], ["tomato passata", 400, "ml", null], ["heavy cream", 120, "ml", null], ["chili powder", 1, "tsp", "mild"]],
+      "steps": ["Marinate the chicken in yogurt, 1 tsp garam masala, chili and salt for at least 20 minutes.", "Sear the chicken in half the butter until browned; set aside.", "Melt the remaining butter and cook onion, garlic and ginger until soft.", "Add passata and remaining garam masala; simmer 15 minutes, then blend smooth.", "Return the chicken, stir in the cream and simmer 10 minutes until cooked through."]
+    },
+    {
+      "author": "arjun@recipehub.local", "title": "Masala Omelette",
+      "description": "A quick, spicy Indian-style omelette with onion, tomato, green chili and fresh coriander. Perfect breakfast in ten minutes.",
+      "image": "/images/seed/breakfast.svg", "cuisine": "INDIAN", "category": "BREAKFAST", "prep": 5, "cook": 5, "difficulty": "EASY", "servings": 1,
+      "tags": ["VEGETARIAN", "GLUTEN_FREE", "LOW_CARB", "HIGH_PROTEIN"], "nutrition": {"calories": 260, "proteinG": 17, "carbsG": 6, "fatG": 19},
+      "ingredients": [["eggs", 3, "", null], ["onion", 0.25, "", "finely chopped"], ["tomato", 0.5, "", "seeded, chopped"], ["green chili", 1, "", "finely chopped"], ["fresh coriander", 1, "tbsp", "chopped"], ["ground turmeric", 0.25, "tsp", null], ["butter", 1, "tsp", null]],
+      "steps": ["Beat the eggs with turmeric and a pinch of salt.", "Stir in onion, tomato, chili and coriander.", "Melt butter in a non-stick pan over medium heat and pour in the eggs.", "Cook until the edges set, fold in half and cook 30 seconds more."]
+    },
+    {
+      "author": "aiko@recipehub.local", "title": "Chicken Teriyaki Rice Bowl",
+      "description": "Juicy pan-glazed chicken thighs in homemade teriyaki sauce over steamed rice with quick-pickled cucumber.",
+      "image": "/images/seed/bowl.svg", "cuisine": "JAPANESE", "category": "LUNCH", "prep": 10, "cook": 20, "difficulty": "EASY", "servings": 2,
+      "tags": ["DAIRY_FREE", "HIGH_PROTEIN"], "nutrition": {"calories": 610, "proteinG": 36, "carbsG": 78, "fatG": 15},
+      "ingredients": [["chicken thighs", 400, "g", "boneless"], ["soy sauce", 3, "tbsp", null], ["mirin", 3, "tbsp", null], ["sugar", 1, "tbsp", null], ["rice", 300, "g", "short grain, cooked"], ["cucumber", 1, "", "thinly sliced"], ["rice vinegar", 2, "tbsp", null], ["sesame seeds", 1, "tsp", null], ["spring onion", 2, "", "sliced"]],
+      "steps": ["Toss the cucumber with rice vinegar and a pinch of salt; set aside.", "Pan-fry the chicken skin-side down for 7 minutes until crisp, then flip and cook 5 minutes.", "Mix soy sauce, mirin and sugar, pour into the pan and simmer, turning the chicken, until glossy.", "Slice the chicken and serve over rice with cucumber, sesame and spring onion."]
+    },
+    {
+      "author": "aiko@recipehub.local", "title": "Miso Soup with Tofu",
+      "description": "Comforting everyday miso soup with silken tofu, wakame and spring onion. Ready in 10 minutes.",
+      "image": "/images/seed/soup.svg", "cuisine": "JAPANESE", "category": "SOUP", "prep": 5, "cook": 10, "difficulty": "EASY", "servings": 2,
+      "tags": ["VEGAN", "VEGETARIAN", "DAIRY_FREE", "LOW_CARB"], "nutrition": {"calories": 110, "proteinG": 8, "carbsG": 8, "fatG": 5},
+      "ingredients": [["kombu dashi", 600, "ml", "or vegetable stock"], ["white miso paste", 3, "tbsp", null], ["silken tofu", 150, "g", "cubed"], ["dried wakame", 1, "tbsp", null], ["spring onion", 1, "", "sliced"]],
+      "steps": ["Heat the dashi until just simmering; add wakame for 2 minutes.", "Add the tofu and warm through gently.", "Turn off the heat and whisk the miso with a ladle of broth, then stir it back in. Do not boil after adding miso.", "Serve topped with spring onion."]
+    },
+    {
+      "author": "aiko@recipehub.local", "title": "Vegetable Yakisoba",
+      "description": "Smoky stir-fried noodles with cabbage, carrot and mushrooms in a tangy yakisoba sauce.",
+      "image": "/images/seed/noodles.svg", "cuisine": "JAPANESE", "category": "DINNER", "prep": 15, "cook": 10, "difficulty": "EASY", "servings": 2,
+      "tags": ["VEGETARIAN", "DAIRY_FREE"], "nutrition": {"calories": 480, "proteinG": 14, "carbsG": 80, "fatG": 11},
+      "ingredients": [["yakisoba noodles", 300, "g", null], ["cabbage", 200, "g", "shredded"], ["carrot", 1, "", "julienned"], ["shiitake mushrooms", 100, "g", "sliced"], ["worcestershire sauce", 2, "tbsp", null], ["soy sauce", 1, "tbsp", null], ["ketchup", 1, "tbsp", null], ["vegetable oil", 1, "tbsp", null]],
+      "steps": ["Mix worcestershire, soy sauce and ketchup for the sauce.", "Stir-fry carrot and mushrooms in hot oil for 3 minutes, then add cabbage for 2 minutes.", "Add the noodles with a splash of water and toss until loosened.", "Pour over the sauce and stir-fry 2 minutes until coated."]
+    },
+    {
+      "author": "sam@recipehub.local", "title": "Mediterranean Quinoa Salad",
+      "description": "A bright, protein-packed salad with quinoa, cucumber, tomatoes, olives, feta and a lemon-oregano dressing. Great for meal prep.",
+      "image": "/images/seed/salad.svg", "cuisine": "MEDITERRANEAN", "category": "SALAD", "prep": 15, "cook": 15, "difficulty": "EASY", "servings": 4,
+      "tags": ["VEGETARIAN", "GLUTEN_FREE"], "nutrition": {"calories": 340, "proteinG": 11, "carbsG": 33, "fatG": 18},
+      "ingredients": [["quinoa", 200, "g", "rinsed"], ["cucumber", 1, "", "diced"], ["cherry tomatoes", 250, "g", "halved"], ["kalamata olives", 80, "g", null], ["feta", 100, "g", "crumbled"], ["red onion", 0.5, "", "finely sliced"], ["lemon", 1, "", "juiced"], ["olive oil", 4, "tbsp", null], ["dried oregano", 1, "tsp", null]],
+      "steps": ["Simmer the quinoa in 400 ml salted water for 12-15 minutes, then spread out to cool.", "Whisk lemon juice, olive oil, oregano, salt and pepper.", "Combine quinoa with cucumber, tomatoes, olives and onion.", "Toss with dressing and top with feta."]
+    },
+    {
+      "author": "sam@recipehub.local", "title": "Fudgy Chocolate Brownies",
+      "description": "Dense, fudgy brownies with a crackly top. One bowl, no mixer, and they keep for days.",
+      "image": "/images/seed/dessert.svg", "cuisine": "AMERICAN", "category": "DESSERT", "prep": 15, "cook": 25, "difficulty": "EASY", "servings": 16,
+      "tags": ["VEGETARIAN"], "nutrition": {"calories": 230, "proteinG": 3, "carbsG": 26, "fatG": 13},
+      "ingredients": [["dark chocolate", 200, "g", "chopped"], ["butter", 150, "g", null], ["sugar", 250, "g", null], ["eggs", 3, "", null], ["all-purpose flour", 90, "g", null], ["cocoa powder", 30, "g", null], ["vanilla extract", 1, "tsp", null]],
+      "steps": ["Heat the oven to 180°C and line a 20 cm square tin.", "Melt chocolate and butter together; stir in sugar.", "Whisk in the eggs one at a time with the vanilla until glossy.", "Fold in flour, cocoa and a pinch of salt.", "Bake 22-25 minutes until just set in the centre. Cool completely before slicing."]
+    },
+    {
+      "author": "sam@recipehub.local", "title": "Avocado Toast with Chili Eggs",
+      "description": "Crunchy sourdough piled with lemony smashed avocado, jammy eggs and chili flakes.",
+      "image": "/images/seed/breakfast.svg", "cuisine": "AMERICAN", "category": "BREAKFAST", "prep": 5, "cook": 7, "difficulty": "EASY", "servings": 2,
+      "tags": ["VEGETARIAN", "DAIRY_FREE"], "nutrition": {"calories": 420, "proteinG": 16, "carbsG": 34, "fatG": 25},
+      "ingredients": [["sourdough bread", 2, "slices", null], ["avocado", 1, "", "ripe"], ["eggs", 2, "", null], ["lemon", 0.5, "", "juiced"], ["chili flakes", 0.5, "tsp", null], ["olive oil", 1, "tbsp", null]],
+      "steps": ["Boil the eggs for 6.5 minutes, then cool in cold water and peel.", "Toast the bread and drizzle with olive oil.", "Mash the avocado with lemon juice, salt and pepper.", "Spread on toast, top with halved eggs and chili flakes."]
+    },
+    {
+      "author": "sam@recipehub.local", "title": "Chicken Tortilla Soup",
+      "description": "Smoky tomato and chipotle broth with shredded chicken, black beans and corn, topped with crunchy tortilla strips.",
+      "image": "/images/seed/soup.svg", "cuisine": "MEXICAN", "category": "SOUP", "prep": 15, "cook": 30, "difficulty": "EASY", "servings": 6,
+      "tags": ["GLUTEN_FREE", "DAIRY_FREE", "HIGH_PROTEIN"], "nutrition": {"calories": 330, "proteinG": 28, "carbsG": 30, "fatG": 10},
+      "ingredients": [["chicken breast", 500, "g", null], ["chicken stock", 1.5, "l", null], ["canned tomatoes", 400, "g", null], ["black beans", 400, "g", "canned, drained"], ["corn kernels", 200, "g", null], ["onion", 1, "", "chopped"], ["garlic", 3, "cloves", null], ["chipotle in adobo", 1, "tbsp", "chopped"], ["corn tortillas", 4, "", "cut into strips"], ["lime", 1, "", null]],
+      "steps": ["Soften onion and garlic in a large pot, then add chipotle, tomatoes and stock.", "Add the whole chicken breasts and simmer 20 minutes until cooked; remove and shred.", "Return the chicken with beans and corn; simmer 5 minutes and add lime juice.", "Bake or fry the tortilla strips until crisp and scatter over each bowl."]
+    },
+    {
+      "author": "arjun@recipehub.local", "title": "Beef and Broccoli Stir-Fry",
+      "description": "Tender slices of beef and crisp broccoli in a glossy garlic-ginger sauce. Faster than takeout.",
+      "image": "/images/seed/stirfry.svg", "cuisine": "CHINESE", "category": "DINNER", "prep": 15, "cook": 10, "difficulty": "MEDIUM", "servings": 3,
+      "tags": ["DAIRY_FREE", "HIGH_PROTEIN"], "nutrition": {"calories": 390, "proteinG": 32, "carbsG": 15, "fatG": 22},
+      "ingredients": [["flank steak", 450, "g", "thinly sliced"], ["broccoli", 300, "g", "florets"], ["soy sauce", 3, "tbsp", null], ["oyster sauce", 2, "tbsp", null], ["cornstarch", 1, "tbsp", null], ["garlic", 3, "cloves", "minced"], ["ginger", 1, "tbsp", "grated"], ["vegetable oil", 2, "tbsp", null]],
+      "steps": ["Toss the beef with 1 tbsp soy sauce and the cornstarch.", "Blanch broccoli for 1 minute and drain.", "Sear the beef in very hot oil in batches; set aside.", "Fry garlic and ginger 30 seconds, add broccoli, beef, remaining soy and oyster sauce with 3 tbsp water. Toss until glossy."]
+    },
+    {
+      "author": "maria@recipehub.local", "title": "Greek Lemon Chicken Traybake",
+      "description": "Chicken thighs, potatoes and red onions roasted with lemon, garlic and oregano until golden and crisp.",
+      "image": "/images/seed/traybake.svg", "cuisine": "GREEK", "category": "DINNER", "prep": 15, "cook": 50, "difficulty": "EASY", "servings": 4,
+      "tags": ["GLUTEN_FREE", "DAIRY_FREE", "HIGH_PROTEIN"], "nutrition": {"calories": 540, "proteinG": 34, "carbsG": 35, "fatG": 28},
+      "ingredients": [["chicken thighs", 8, "", "bone-in, skin-on"], ["potatoes", 800, "g", "cut into wedges"], ["red onion", 2, "", "quartered"], ["lemon", 2, "", null], ["garlic", 6, "cloves", "smashed"], ["dried oregano", 2, "tsp", null], ["olive oil", 4, "tbsp", null]],
+      "steps": ["Heat the oven to 200°C.", "Toss potatoes, onion and garlic with half the oil, oregano, salt and the juice of one lemon.", "Nestle the chicken on top, skin side up; rub with remaining oil and season.", "Roast 45-50 minutes until the chicken is golden and cooked through. Squeeze over the second lemon to serve."]
+    },
+    {
+      "author": "aiko@recipehub.local", "title": "Fresh Vietnamese Spring Rolls",
+      "description": "Rice paper rolls filled with prawns, herbs, vermicelli and crunchy vegetables, served with a peanut dipping sauce.",
+      "image": "/images/seed/rolls.svg", "cuisine": "VIETNAMESE", "category": "APPETIZER", "prep": 30, "cook": 5, "difficulty": "MEDIUM", "servings": 4,
+      "tags": ["DAIRY_FREE", "PESCATARIAN", "GLUTEN_FREE"], "nutrition": {"calories": 260, "proteinG": 15, "carbsG": 34, "fatG": 7},
+      "ingredients": [["rice paper wrappers", 12, "", null], ["cooked prawns", 250, "g", "halved lengthwise"], ["rice vermicelli", 100, "g", null], ["lettuce", 1, "head", "leaves separated"], ["carrot", 1, "", "julienned"], ["fresh mint", 1, "bunch", null], ["peanut butter", 3, "tbsp", null], ["hoisin sauce", 2, "tbsp", null]],
+      "steps": ["Cook the vermicelli according to the packet, rinse and drain.", "Dip a rice paper wrapper in warm water for 10 seconds and lay it flat.", "Layer prawns, lettuce, noodles, carrot and mint, then fold the sides and roll tightly.", "Whisk peanut butter, hoisin and warm water into a dipping sauce."]
+    },
+    {
+      "author": "sam@recipehub.local", "title": "Overnight Oats with Berries",
+      "description": "No-cook creamy oats that you prepare the night before. Endlessly customisable.",
+      "image": "/images/seed/breakfast.svg", "cuisine": "AMERICAN", "category": "BREAKFAST", "prep": 5, "cook": 0, "difficulty": "EASY", "servings": 1,
+      "tags": ["VEGETARIAN"], "nutrition": {"calories": 350, "proteinG": 14, "carbsG": 52, "fatG": 9},
+      "ingredients": [["rolled oats", 50, "g", null], ["milk", 120, "ml", null], ["yogurt", 60, "g", null], ["chia seeds", 1, "tbsp", null], ["honey", 1, "tsp", null], ["mixed berries", 80, "g", null]],
+      "steps": ["Stir oats, milk, yogurt, chia and honey in a jar.", "Cover and refrigerate overnight.", "Top with berries in the morning and enjoy cold."]
+    },
+    {
+      "author": "maria@recipehub.local", "title": "Shakshuka",
+      "description": "Eggs gently poached in a spiced tomato and pepper sauce. Serve straight from the pan with crusty bread.",
+      "image": "/images/seed/traybake.svg", "cuisine": "MIDDLE_EASTERN", "category": "BREAKFAST", "prep": 10, "cook": 20, "difficulty": "EASY", "servings": 3,
+      "tags": ["VEGETARIAN", "GLUTEN_FREE"], "nutrition": {"calories": 280, "proteinG": 14, "carbsG": 16, "fatG": 18},
+      "ingredients": [["eggs", 6, "", null], ["canned tomatoes", 800, "g", null], ["red bell pepper", 1, "", "sliced"], ["onion", 1, "", "sliced"], ["garlic", 3, "cloves", null], ["ground cumin", 1, "tsp", null], ["smoked paprika", 1, "tsp", null], ["olive oil", 2, "tbsp", null], ["feta", 50, "g", "optional"]],
+      "steps": ["Cook the onion and pepper in olive oil for 8 minutes until soft.", "Add garlic, cumin and paprika for 1 minute, then the tomatoes. Simmer 10 minutes.", "Make 6 wells and crack in the eggs. Cover and cook 5-7 minutes until whites are set.", "Crumble over feta and serve with bread."]
+    }
+  ],
+  "drafts": [
+    {"author": "sam@recipehub.local", "title": "Work-in-progress Banana Bread", "description": "Still testing the sugar level on this one - not published yet.", "image": "/images/seed/dessert.svg", "cuisine": "AMERICAN", "category": "DESSERT", "prep": 15, "cook": 55, "difficulty": "EASY", "servings": 10, "tags": ["VEGETARIAN"], "ingredients": [["bananas", 3, "", "very ripe"], ["all-purpose flour", 250, "g", null], ["sugar", 120, "g", null], ["butter", 100, "g", "melted"], ["eggs", 2, "", null], ["baking soda", 1, "tsp", null]], "steps": ["Mash bananas and mix with melted butter, sugar and eggs.", "Fold in flour and baking soda.", "Bake at 175°C for 55 minutes."]}
+  ],
+  "reviews": [
+    ["arjun@recipehub.local", "Classic Spaghetti Carbonara", 5, "Finally a carbonara that does not scramble. The off-heat trick works!"],
+    ["aiko@recipehub.local", "Classic Spaghetti Carbonara", 4, "Delicious. I used pancetta and it was still great."],
+    ["sam@recipehub.local", "Classic Spaghetti Carbonara", 5, null],
+    ["maria@recipehub.local", "Weeknight Chickpea Curry", 5, "My new Monday dinner. Added sweet potato too."],
+    ["sam@recipehub.local", "Weeknight Chickpea Curry", 4, "Lovely and easy. A bit more chili next time."],
+    ["aiko@recipehub.local", "Butter Chicken", 5, "Rich and so good with naan."],
+    ["maria@recipehub.local", "Chicken Teriyaki Rice Bowl", 4, "Simple and tasty, kids loved it."],
+    ["arjun@recipehub.local", "Miso Soup with Tofu", 5, null],
+    ["maria@recipehub.local", "Fudgy Chocolate Brownies", 5, "Perfectly fudgy. Do not overbake!"],
+    ["arjun@recipehub.local", "Fudgy Chocolate Brownies", 4, "Great texture."],
+    ["aiko@recipehub.local", "Mediterranean Quinoa Salad", 4, "Great for lunches all week."],
+    ["sam@recipehub.local", "Shakshuka", 5, "Brunch hit."],
+    ["aiko@recipehub.local", "Greek Lemon Chicken Traybake", 4, null],
+    ["maria@recipehub.local", "Beef and Broccoli Stir-Fry", 3, "Good, but I would add more sauce."]
+  ],
+  "comments": [
+    ["sam@recipehub.local", "Classic Spaghetti Carbonara", "Can I use parmesan instead of pecorino?"],
+    ["maria@recipehub.local", "Classic Spaghetti Carbonara", "Yes! Parmesan is milder and a little sweeter, but it works well."],
+    ["aiko@recipehub.local", "Weeknight Chickpea Curry", "Does this freeze well?"],
+    ["arjun@recipehub.local", "Weeknight Chickpea Curry", "Absolutely, it keeps for up to 3 months in the freezer."],
+    ["maria@recipehub.local", "Vegetable Yakisoba", "Made this with udon noodles and it was fantastic."]
+  ],
+  "favorites": [
+    ["sam@recipehub.local", "Weeknight Chickpea Curry"],
+    ["sam@recipehub.local", "Miso Soup with Tofu"],
+    ["sam@recipehub.local", "Classic Spaghetti Carbonara"],
+    ["maria@recipehub.local", "Butter Chicken"],
+    ["maria@recipehub.local", "Fudgy Chocolate Brownies"],
+    ["arjun@recipehub.local", "Classic Spaghetti Carbonara"],
+    ["arjun@recipehub.local", "Shakshuka"],
+    ["aiko@recipehub.local", "Mediterranean Quinoa Salad"],
+    ["aiko@recipehub.local", "Weeknight Chickpea Curry"]
+  ]
+}

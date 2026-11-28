@@ -1,0 +1,4 @@
+# Shell scripts must keep LF endings or they fail inside Linux containers (common Windows checkout issue).
+*.sh text eol=lf
+*.ps1 text eol=crlf
+* text=auto

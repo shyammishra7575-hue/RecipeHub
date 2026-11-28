@@ -1,0 +1,15 @@
+app:
+  jwt:
+    secret: test-only-secret-not-for-production-0123456789
+  rate-limit:
+    enabled: false
+  seed:
+    enabled: false
+  uploads:
+    dir: ${java.io.tmpdir}/recipehub-test-uploads
+  ai:
+    enabled: false
+logging:
+  level:
+    com.recipehub: WARN
+    org.testcontainers: WARN
